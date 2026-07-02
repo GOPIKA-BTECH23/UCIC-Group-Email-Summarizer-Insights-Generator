@@ -1,0 +1,526 @@
+[
+  {
+    "department": "Collections",
+    "thread_id": "T001",
+    "tasks": [
+      {
+        "task": "Get written commitment from the client",
+        "owner": "Rohan",
+        "due_date": "2026-06-03",
+        "status": "open"
+      },
+      {
+        "task": "Update portfolio tracker with risk status as amber",
+        "owner": "Ananya",
+        "due_date": "2026-06-04",
+        "status": "open"
+      },
+      {
+        "task": "Add account to daily collections alert",
+        "owner": null,
+        "due_date": null,
+        "status": "open"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "GreenSprout repayment delay and field follow-up",
+    "summary": "GreenSprout's May instalment is overdue by 5 days. The client has cited a delay in collections from their institutional buyer and expects to clear the instalment by 08-Jun-2026. The team is following up to ensure payment is received and to update the portfolio tracker with the risk status.",
+    "topic": "GreenSprout Agro Pvt Ltd"
+  },
+  {
+    "department": "Operations",
+    "thread_id": "T002",
+    "tasks": [
+      {
+        "task": "Obtain board resolution",
+        "owner": null,
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Receive final insurance endorsement naming UCIC as loss payee",
+        "owner": null,
+        "due_date": null,
+        "status": "open"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "SolarGrid tranche disbursement documentation",
+    "summary": "The SolarGrid Tranche 2 disbursement is pending due to incomplete conditions precedent (CPs), including the board resolution and insurance endorsement. The client team has confirmed that the board resolution will be signed and the insurance endorsement is expected by 06-Jun-2026. The final endorsement naming UCIC as loss payee is required for disbursement.",
+    "topic": "SolarGrid Micro Energy LLP"
+  },
+  {
+    "department": "Credit Monitoring",
+    "thread_id": "T003",
+    "tasks": [
+      {
+        "task": "Check DSCR tab internally",
+        "owner": null,
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Add reminder for 10-Jun and 12-Jun",
+        "owner": "Ananya",
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Create covenant file validation logic using Python",
+        "owner": "Arjun",
+        "due_date": "14-Jun-2026",
+        "status": "open"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "EduBridge quarterly covenant reporting",
+    "summary": "EduBridge has uploaded their Q4 MIS, but the file is missing the DSCR tab and auditor certification. The borrower has stated that the auditor certification will be available by 10-Jun-2026 and they will check the DSCR tab internally. The team is discussing the possibility of automating template validation for covenant uploads.",
+    "topic": "EduBridge Skills Foundation"
+  },
+  {
+    "department": "IT Support",
+    "thread_id": "T004",
+    "tasks": [
+      {
+        "task": "Update FAQ",
+        "owner": "Sridhar Manjunath",
+        "due_date": "2026-09-09",
+        "status": "open"
+      },
+      {
+        "task": "Coordinate with vendor for clearer validation message",
+        "owner": "Sridhar Manjunath",
+        "due_date": "2026-09-09",
+        "status": "open"
+      },
+      {
+        "task": "Log UX defect",
+        "owner": "Sridhar Manjunath",
+        "due_date": null,
+        "status": "done"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "HealthRoots borrower portal upload issue",
+    "summary": "The borrower portal is experiencing an upload issue with bank statements, specifically with files over 10 MB and password-protected PDFs. The current error message is not informative, and similar issues have been faced by other borrowers. The technology team will work on improving the error message and updating the FAQ.",
+    "topic": "HealthRoots Clinics Pvt Ltd"
+  },
+  {
+    "department": "Compliance",
+    "thread_id": "T005",
+    "tasks": [
+      {
+        "task": "Prepare PII inventory",
+        "owner": "Arjun Pillai",
+        "due_date": "2026-06-11",
+        "status": "open"
+      },
+      {
+        "task": "Create restricted test folder",
+        "owner": "Sridhar Manjunath",
+        "due_date": "tomorrow",
+        "status": "open"
+      },
+      {
+        "task": "Build a PII scanner",
+        "owner": null,
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Develop masking rules",
+        "owner": null,
+        "due_date": null,
+        "status": "open"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "PII masking for DPDP readiness",
+    "summary": "The company needs to identify and mask personally identifiable information (PII) such as PAN, Aadhaar reference, phone numbers, email IDs, and bank details in reports shared outside core teams. Arjun Pillai will run a scan across Excel reports to classify possible PII fields. The team is also discussing the development of a PII scanner and masking rules.",
+    "topic": "DPDP Readiness Project"
+  },
+  {
+    "department": "Technology",
+    "thread_id": "T006",
+    "tasks": [
+      {
+        "task": "Prepare a duplicate candidate list for review",
+        "owner": "Arjun Pillai",
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Create a review sheet with confidence score and suggested primary record",
+        "owner": "Arjun Pillai",
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Approve merges",
+        "owner": "Nandita Bose",
+        "due_date": "13-Jun-2026",
+        "status": "open"
+      },
+      {
+        "task": "Finish first dedupe review",
+        "owner": null,
+        "due_date": "13-Jun-2026",
+        "status": "open"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "Zoho CRM duplicate client records",
+    "summary": "The CRM pipeline count is inflated due to duplicate client records, such as FarmLink/Farmlink Technologies and HealthRoots/Health Roots Clinics. A plan has been proposed to run a fuzzy match on company name and GST/PAN to identify duplicates. The team will create a review sheet with confidence scores and suggested primary records for approval.",
+    "topic": "CRM Data Quality"
+  },
+  {
+    "department": "Finance",
+    "thread_id": "T007",
+    "tasks": [
+      {
+        "task": "Confirm service acceptance",
+        "owner": "Deepa Iyer",
+        "due_date": "15-Jun-2026",
+        "status": "open"
+      },
+      {
+        "task": "Process payment",
+        "owner": null,
+        "due_date": "15-Jun-2026",
+        "status": "open"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "Vendor invoice approval and GST details",
+    "summary": "The FinBot invoice for May is missing a PO reference and GST breakup, which is required for accounts to process the payment. The vendor has been requested to resend a corrected invoice with the necessary details. The revised invoice has been received with a due date of 15-Jun-2026.",
+    "topic": "FinBot Solutions"
+  },
+  {
+    "department": "Technology",
+    "thread_id": "T008",
+    "tasks": [
+      {
+        "task": "Build the first workflow",
+        "owner": "Arjun Pillai",
+        "due_date": "2026-06-16",
+        "status": "open"
+      },
+      {
+        "task": "Share last month's anonymized MIS export",
+        "owner": "Meera Nair",
+        "due_date": "2026-06-11",
+        "status": "open"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "n8n workflow prototype for monthly MIS",
+    "summary": "The team is working on a prototype for automating the monthly MIS using n8n. The scope includes pulling a CSV export, validating mandatory columns, and pushing the clean output to a Google Sheet. The validation rules have been discussed and include checks for missing borrower ID, negative outstanding amount, blank due date, and mismatch between principal outstanding and repayment schedule.",
+    "topic": "Monthly MIS Automation"
+  },
+  {
+    "department": "Operations",
+    "thread_id": "T009",
+    "tasks": [
+      {
+        "task": "Update LMS with approved schedule",
+        "owner": "Sridhar Manjunath",
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Verify LMS update",
+        "owner": "Meera Nair",
+        "due_date": "11-Jun-2026",
+        "status": "open"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "Repayment schedule mismatch in LMS",
+    "summary": "There is a mismatch in the repayment schedule for FarmLink Technologies in the LMS, showing a June instalment of 18.4 lakh, while the sanction letter addendum shows 16.9 lakh after moratorium adjustment. The reminder batch has been paused to prevent client confusion. The approved schedule file and addendum are required to update the LMS.",
+    "topic": "FarmLink Technologies"
+  },
+  {
+    "department": "Information Security",
+    "thread_id": "T010",
+    "tasks": [
+      {
+        "task": "Send employee advisory",
+        "owner": "Sridhar Manjunath",
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Provide closure note to Kavya",
+        "owner": null,
+        "due_date": "12-Jun-2026",
+        "status": "open"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "Phishing alert and mailbox rule check",
+    "summary": "A suspicious email was reported, pretending to be from a senior leader and asking for a WhatsApp number. The sender domain has been blocked and no mailbox forwarding rule was found. An incident register has been updated as an attempted impersonation.",
+    "topic": "Phishing Simulation / Incident"
+  },
+  {
+    "department": "Business",
+    "thread_id": "T011",
+    "tasks": [
+      {
+        "task": "Provide collections trend update",
+        "owner": "Rohan",
+        "due_date": "2026-06-12",
+        "status": "open"
+      },
+      {
+        "task": "Provide risk view update",
+        "owner": "Sneha",
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Provide automation update",
+        "owner": "Prasanna",
+        "due_date": "2026-06-12",
+        "status": "open"
+      },
+      {
+        "task": "Send commentary inputs for the Board MIS",
+        "owner": null,
+        "due_date": "2026-06-13",
+        "status": "open"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "Board MIS commentary and portfolio trend",
+    "summary": "The team is working on providing commentary inputs for the Board MIS, including collections trend, top 5 overdue accounts, sector exposure changes, and automation updates. The inputs are required to be sent by 13-Jun. The team members are sharing their respective updates, with Rohan working on collections, Sneha on risk, and Prasanna on automation.",
+    "topic": "Board MIS"
+  },
+  {
+    "department": "Legal",
+    "thread_id": "T012",
+    "tasks": [
+      {
+        "task": "Prepare 20 approved clause samples",
+        "owner": "Vivek S",
+        "due_date": "2026-06-17",
+        "status": "open"
+      },
+      {
+        "task": "Create a simple searchable repository prototype",
+        "owner": "Arjun",
+        "due_date": null,
+        "status": "open"
+      }
+    ],
+    "priority": "Medium",
+    "thread_title": "Sanction letter clause library automation",
+    "summary": "The team is discussing the automation of a sanction letter clause library to reduce the risk of outdated language. They plan to create a controlled library with approved versions of clauses, categorized and tagged for easy search and selection. Vivek will prepare 20 approved clause samples by 17-Jun-2026, and then a prototype will be built.",
+    "topic": "Sanction Letter Automation"
+  },
+  {
+    "department": "Finance",
+    "thread_id": "T013",
+    "tasks": [
+      {
+        "task": "Develop a matching script using amount, date +/- 2 days, and fuzzy name score",
+        "owner": "Arjun Pillai",
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Share anonymized bank statement",
+        "owner": "Amit Verma",
+        "due_date": "2026-06-14",
+        "status": "open"
+      },
+      {
+        "task": "Document matching logic",
+        "owner": "Arjun Pillai",
+        "due_date": null,
+        "status": "open"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "Treasury bank reconciliation automation",
+    "summary": "The team is discussing the automation of bank reconciliation to match repayments by amount, date window, and probable borrower name. Manual matching is currently taking too long due to the lack of borrower ID in bank narrations. The team is working on developing a script to automate this process.",
+    "topic": "Bank Reconciliation"
+  },
+  {
+    "department": "Operations",
+    "thread_id": "T014",
+    "tasks": [
+      {
+        "task": "Obtain beneficial ownership declaration and latest address proof for one director",
+        "owner": null,
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Add KYC deficiency checklist to automation backlog",
+        "owner": null,
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Write to client regarding KYC deficiency",
+        "owner": "Nikhil Shah",
+        "due_date": null,
+        "status": "open"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "KYC document deficiency and client follow-up",
+    "summary": "The KYC file for UrbanWell Foods Pvt Ltd is missing a beneficial ownership declaration and the latest address proof for one director. The credit review is scheduled for 18-Jun, but it may be pushed if the documents do not arrive by 15-Jun. The team is discussing the addition of a deficiency checklist for KYC uploads to prevent similar issues in the future.",
+    "topic": "UrbanWell Foods Pvt Ltd"
+  },
+  {
+    "department": "HR",
+    "thread_id": "T015",
+    "tasks": [
+      {
+        "task": "Send practical task to shortlisted candidates",
+        "owner": null,
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Share evaluation criteria and scorecard",
+        "owner": "Prasanna Alagesan",
+        "due_date": "2026-06-15",
+        "status": "open"
+      },
+      {
+        "task": "Shortlist CVs into A/B/C buckets and send top profiles",
+        "owner": "Priya Thomas",
+        "due_date": "2026-06-14",
+        "status": "open"
+      }
+    ],
+    "priority": "Medium",
+    "thread_title": "Automation intern hiring assignment",
+    "summary": "The HR team is working on hiring an automation intern and has received 37 CVs. They plan to send a practical task to shortlisted candidates instead of asking generic interview questions. The task will test automation, AI usage, dashboarding, and problem breakdown skills.",
+    "topic": "RPA & AI Automation Intern"
+  },
+  {
+    "department": "Data Governance",
+    "thread_id": "T016",
+    "tasks": [
+      {
+        "task": "Configure view",
+        "owner": "Arjun",
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Ensure access expires in 90 days",
+        "owner": "Sridhar",
+        "due_date": null,
+        "status": "open"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "Data lake access request for collections dashboard",
+    "summary": "The collections team has requested access to specific fields for the new dashboard, including repayment status, overdue days, and client contact fields. The request requires business purpose, exact fields, and approval from the department head. The access has been approved with field-level restriction and will expire in 90 days unless renewed.",
+    "topic": "Collections Dashboard"
+  },
+  {
+    "department": "Risk",
+    "thread_id": "T017",
+    "tasks": [
+      {
+        "task": "Create a one-page automation design and data requirement note",
+        "owner": "Arjun Pillai",
+        "due_date": "2026-06-20",
+        "status": "open"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "Portfolio monitoring early-warning triggers",
+    "summary": "The team is discussing the implementation of automated early warning triggers for portfolio monitoring, including overdue ageing, covenant delay, rating movement, and repeated restructuring requests. The credit team currently tracks covenant delay manually, and automation could help with weekly reviews. Initial thresholds for amber and red flags have been proposed, including days past due and covenant overdue within or beyond the cure period.",
+    "topic": "Early Warning System"
+  },
+  {
+    "department": "Credit",
+    "thread_id": "T018",
+    "tasks": [
+      {
+        "task": "Resolve CIBIL API mismatch",
+        "owner": "Ananya Rao",
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Attach exception note to credit committee",
+        "owner": "Ananya Rao",
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Check logs and raise issue with vendor",
+        "owner": "Sridhar Manjunath",
+        "due_date": null,
+        "status": "done"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "CIBIL API mismatch and manual override",
+    "summary": "There is a mismatch between the CIBIL API results and the manual bureau pull for a borrower director. The API returned a no-hit result, but the manual pull shows an active record. The issue has been identified as a mapping problem with the middle-name field and a temporary workaround has been documented.",
+    "topic": "Credit Bureau Integration"
+  },
+  {
+    "department": "Business",
+    "thread_id": "T019",
+    "tasks": [
+      {
+        "task": "Draft a field visit capture template",
+        "owner": "Arjun",
+        "due_date": "2026-06-24",
+        "status": "open"
+      },
+      {
+        "task": "Pilot with 3 visits next month",
+        "owner": null,
+        "due_date": null,
+        "status": "open"
+      }
+    ],
+    "priority": "Medium",
+    "thread_title": "Field visit notes digitization",
+    "summary": "The team is discussing the idea of digitizing field visit notes to standardize the process and pull insights into the client view. The notes currently stay in WhatsApp notes or notebooks, and the team wants to create a template to capture useful details. A pilot with 3 visits is planned for next month.",
+    "topic": "Field Visit Notes"
+  },
+  {
+    "department": "Technology",
+    "thread_id": "T020",
+    "tasks": [
+      {
+        "task": "Capture logs and check SLA clause",
+        "owner": "Sridhar Manjunath",
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Mark impacted files and confirm all were processed after retry",
+        "owner": "Nikhil Shah",
+        "due_date": null,
+        "status": "open"
+      },
+      {
+        "task": "Share RCA",
+        "owner": "Vendor Support",
+        "due_date": "21-Jun-2026",
+        "status": "open"
+      },
+      {
+        "task": "Add uptime monitoring for the API",
+        "owner": null,
+        "due_date": null,
+        "status": "open"
+      }
+    ],
+    "priority": "High",
+    "thread_title": "API vendor downtime SLA escalation",
+    "summary": "The KYC API experienced intermittent downtime, impacting 6 onboarding files that had to be retried manually. The vendor has restored the service and will share a root cause analysis (RCA) by June 21, 2026. The team is currently assessing the situation to determine if an SLA breach occurred and is discussing potential improvements such as adding uptime monitoring for the API.",
+    "topic": "KYC API Vendor"
+  }
+]

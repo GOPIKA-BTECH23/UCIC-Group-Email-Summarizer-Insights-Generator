@@ -1,0 +1,10 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.agents/
+.codex/
+.DS_Store
+Thumbs.db
+UCIC-Case-Study-Submission/
+UCIC-Case-Study-Submission.zip
